@@ -1,6 +1,7 @@
 # Tipos de redes que se pueden implementar
 ## ¿Qué son la redes?
 Se refiere a un número de sistemas informáticos conectados entre sí mediante una serie de dispositivos alámbricos o inalámbricos, gracias a los cuales pueden compartir información en paquetes de datos, transmitidos mediante impulsos eléctricos, ondas electromagnéticas o cualquier otro medio físico. Cuando se dispone de computadores en red, es posible crear una comunicación interna, compartir un punto de acceso a Internet o la administración de periféricos (impresoras, escáneres, etc.), así como el envío veloz de datos y archivos sin necesidad de dispositivos de almacenamiento secundario.
+## ![REDES](https://github.com/FundComputacionles-P-Oct20-Feb21/taller14-grupo01/blob/main/10.jpg?raw=true)
 ##  Tipos de redes informáticos que se utilizan en la área de la computación
 ### 1. Redes LAN
 Si una red está formada por más de un ordenador, esta recibe el nombre de Local Area Network (LAN). Se trata de las redes de menor tamaño, como las que existen en un locutorio o cyber café, o un departamento. En cada red LAN existen una serie de elementos compartidos y disponibles para los usuarios que estén conectados dentro de esta red interna. Solamente ellos podrán disponer de estos recursos sin intervención o acceso externo.
