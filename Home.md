@@ -27,7 +27,7 @@ Las redes de área de almacenamiento (SAN) son una tecnología usada para enlaza
 ## ![SAN](https://github.com/FundComputacionles-P-Oct20-Feb21/taller14-grupo01/blob/main/8.png?raw=true)
 ### 8. Redes VLAN (Virtual Local Area Network)
 Funciona como una VPN dentro de una red local. Permite la creación de una conexión privada entre dos o más nodos dentro del universo de una LAN. Ideal, por ejemplo, para separar el acceso a la red de diferentes departamentos de una empresa. Son creadas vía software, por lo que sus nodos no necesitan estar interconectados directamente entre sí.
-## ![VLAN](https://github.com/FundComputacionles-P-Oct20-Feb21/taller14-grupo01/blob/main/8.png?raw=true)
+## ![VLAN](https://github.com/FundComputacionles-P-Oct20-Feb21/taller14-grupo01/blob/main/11.png?raw=true)
 ## Bibliografía
 Rivas, R. (2019). ¿Qué es una Red PAN o red de área personal? Obtenido de Intelecto Universal: https://intelectouniversal.com/informatica/red-pan/
 
