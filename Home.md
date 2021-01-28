@@ -37,4 +37,4 @@ GPC. (2019). REDES INFORMÁTICAS LAN, MAN Y WAN: ¿CUÁL ES LA DIFERENCIA ENTRE 
 
 Raffino, M. E. (2020). REDES INFORMÁTICAS. Obtenido de Concepto.de: https://concepto.de/redes-informaticas/
 
-Digital IONOS. (2019). Conoce los tipos de redes más importantes. Obtenido de Digital: https://www.ionos.es/digitalguide/servidores/know-how/los-tipos-de-redes-mas-conocidos/(Digital IONOS, 2019)
+Digital IONOS. (2019). Conoce los tipos de redes más importantes. Obtenido de Digital: https://www.ionos.es/digitalguide/servidores/know-how/los-tipos-de-redes-mas-conocidos/
