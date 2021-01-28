@@ -1,4 +1,6 @@
 # Tipos de redes que se pueden implementar
+***
+
 ## ¿Qué son la redes?
 Se refiere a un número de sistemas informáticos conectados entre sí mediante una serie de dispositivos alámbricos o inalámbricos, gracias a los cuales pueden compartir información en paquetes de datos, transmitidos mediante impulsos eléctricos, ondas electromagnéticas o cualquier otro medio físico. Cuando se dispone de computadores en red, es posible crear una comunicación interna, compartir un punto de acceso a Internet o la administración de periféricos (impresoras, escáneres, etc.), así como el envío veloz de datos y archivos sin necesidad de dispositivos de almacenamiento secundario.
 ## ![REDES](https://github.com/FundComputacionles-P-Oct20-Feb21/taller14-grupo01/blob/main/10.jpg?raw=true)
@@ -14,7 +16,10 @@ Las redes PAN o Redes de Área Personal se utilizan para la conexión de un grup
 La Metropolitan Area Network (MAN) o red de área metropolitana es una red de telecomunicaciones de banda ancha que comunica varias redes LAN en una zona geográficamente cercana estas designan redes de tamaño intermedio, como las empleadas en los campus universitarios o en grandes bibliotecas o empresas, que conectan distintas áreas alejadas entre sí.
 ## ![PAN](https://github.com/FundComputacionles-P-Oct20-Feb21/taller14-grupo01/blob/main/3.jpg?raw=true)
 ### 4. Redes WAN
-Las Wide Area Networks (WAN) o redes de área amplia se extienden por zonas geográficas como países o continentes. El número de redes locales o terminales individuales que forman parte de una WAN es, en principio, ilimitado. ENn el caso de las Wide Area Networks entran en juego técnicas como IP/MPLS (Multiprotocol Label Switching), PDH (Plesiochronous Digital Hierarchy), SDH (Synchronous Digital Hierarchy), SONET (Synchronous Optical Network), ATM (Asynchronous Transfer Mode) y, rara vez, el estándar obsoleto X.25. Por ejemplo, una empresa que ofrece servicios de Internet, a todos sus clientes.
+Las Wide Area Networks (WAN) o redes de área amplia se extienden por zonas geográficas como países o continentes. El número de redes locales o terminales individuales que forman parte de una WAN es, en principio, ilimitado. 
+Estas son las más abarcativas y de mayor velocidad, que cubren una extensa porción geográfica del planeta, cuando no al mundo entero.
+Las redes WAN incorporan diversas redes de menor tamaño en una sola, interconectando así usuarios separados por enormes distancias, con mayores tasas de transmisión y con diversos niveles (capas) de datos.
+Esto implica la necesidad de máquinas dedicadas por completo a la ejecución de programas de usuario (hosts), la presencia de aparatos enrutadores y conmutadores, o la utilización de máscaras de sub-red para conectar varios hosts. Por ejemplo, una empresa que ofrece servicios de Internet, a todos sus clientes.
 ## ![WAN](https://github.com/FundComputacionles-P-Oct20-Feb21/taller14-grupo01/blob/main/5.jpg?raw=true)
 ### 5. Redes GAN
 Una red global como Internet recibe el nombre de Global Area Network (GAN), sin embargo no es la única red de ordenadores de esta índole. Las empresas que también son activas a nivel internacional mantienen redes aisladas que comprenden varias redes WAN y que logran, así, la comunicación entre los ordenadores de las empresas a nivel mundial. Las redes GAN utilizan la infraestructura de fibra de vidrio de las redes de área amplia (Wide Area Networks) y las agrupan mediante cables submarinos internacionales o transmisión por satélite.
