@@ -31,7 +31,8 @@ Una red privada virtual (VPN) es una red de comunicación virtual que utiliza la
 Las redes de área de almacenamiento (SAN) son una tecnología usada para enlazar unidades de almacenamiento (básicamente discos duros) a una red local, de manera de compartir su uso en todas las áreas de una empresa. Este sistema puede crecer casi ilimitadamente sin afectar el rendimiento de la red ya que el tráfico de almacenamiento se mantiene separado del tráfico de los usuarios.
 ## ![SAN](https://github.com/FundComputacionles-P-Oct20-Feb21/taller14-grupo01/blob/main/8.png?raw=true)
 ### 8. Redes VLAN (Virtual Local Area Network)
-Funciona como una VPN dentro de una red local. Permite la creación de una conexión privada entre dos o más nodos dentro del universo de una LAN. Ideal, por ejemplo, para separar el acceso a la red de diferentes departamentos de una empresa. Son creadas vía software, por lo que sus nodos no necesitan estar interconectados directamente entre sí.
+Funciona como una VPN dentro de una red local. Permite la creación de una conexión privada entre dos o más nodos dentro del universo de una LAN. Ideal, por ejemplo, para separar el acceso a la red de diferentes departamentos de una empresa. Son creadas vía software, por lo que sus nodos no necesitan estar interconectados directamente entre sí. 
+Una VLAN consiste en dos o más redes de computadoras que se comportan como si estuviesen conectados al mismo computador, aunque se encuentren físicamente conectados a diferentes segmentos de una red de área local 
 ## ![VLAN](https://github.com/FundComputacionles-P-Oct20-Feb21/taller14-grupo01/blob/main/11.png?raw=true)
 ## Bibliografía
 Rivas, R. (2019). ¿Qué es una Red PAN o red de área personal? Obtenido de Intelecto Universal: https://intelectouniversal.com/informatica/red-pan/
